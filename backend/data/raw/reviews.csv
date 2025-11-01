@@ -1,0 +1,682 @@
+review_id,product_id,user_id,rating,review_text,review_date
+1,1,21,4,"Average product, nothing special",2025-10-18 01:11:48.393652
+2,1,32,3,Perfect for my needs,2025-10-02 01:11:48.393652
+3,1,36,3,"Average product, nothing special",2025-10-02 01:11:48.393652
+4,1,17,5,Disappointed with the quality,2025-10-01 01:11:48.393652
+5,1,47,4,Excellent value for money,2025-10-14 01:11:48.393652
+6,1,18,4,"Not bad, could be better",2025-09-29 01:11:48.393652
+7,1,50,5,Excellent value for money,2025-10-15 01:11:48.393652
+8,1,12,2,Perfect for my needs,2025-10-06 01:11:48.393652
+9,2,23,3,"Not bad, could be better",2025-09-30 01:11:48.393652
+10,2,15,3,"Not bad, could be better",2025-10-06 01:11:48.393652
+11,2,38,5,Perfect for my needs,2025-10-07 01:11:48.393652
+12,2,10,1,Disappointed with the quality,2025-10-08 01:11:48.393652
+13,3,47,5,Excellent value for money,2025-10-08 01:11:48.393652
+14,3,25,4,"Average product, nothing special",2025-10-20 01:11:48.393652
+15,3,1,5,Excellent value for money,2025-10-21 01:11:48.393652
+16,3,39,5,"Not bad, could be better",2025-10-13 01:11:48.393652
+17,3,42,3,Good quality and fast delivery,2025-10-17 01:11:48.393652
+18,4,37,5,Outstanding quality and service,2025-09-30 01:11:48.393652
+19,4,35,5,Disappointed with the quality,2025-09-29 01:11:48.393652
+20,4,2,5,Disappointed with the quality,2025-09-27 01:11:48.394649
+21,5,2,5,Excellent value for money,2025-10-09 01:11:48.394649
+22,5,18,5,"Average product, nothing special",2025-10-06 01:11:48.394649
+23,5,42,4,Excellent value for money,2025-09-27 01:11:48.394649
+24,5,50,4,"Not bad, could be better",2025-10-02 01:11:48.394649
+25,6,6,5,"Average product, nothing special",2025-09-26 01:11:48.394649
+26,6,19,5,"Not bad, could be better",2025-10-19 01:11:48.394649
+27,6,18,4,Perfect for my needs,2025-10-17 01:11:48.394649
+28,6,5,5,Perfect for my needs,2025-10-10 01:11:48.394649
+29,6,48,4,"Great product, highly recommend!",2025-10-21 01:11:48.394649
+30,6,16,4,Outstanding quality and service,2025-09-26 01:11:48.394649
+31,7,7,4,Outstanding quality and service,2025-10-06 01:11:48.394649
+32,7,8,5,"Not bad, could be better",2025-10-04 01:11:48.394649
+33,7,42,5,Excellent value for money,2025-10-07 01:11:48.394649
+34,7,13,5,Perfect for my needs,2025-10-16 01:11:48.394649
+35,7,6,5,Good quality and fast delivery,2025-10-02 01:11:48.394649
+36,7,17,4,Perfect for my needs,2025-10-14 01:11:48.394649
+37,7,16,4,Perfect for my needs,2025-10-05 01:11:48.394649
+38,8,40,5,"Average product, nothing special",2025-10-22 01:11:48.394649
+39,8,33,3,"Great product, highly recommend!",2025-10-02 01:11:48.394649
+40,8,38,5,Excellent value for money,2025-10-12 01:11:48.394649
+41,9,38,4,"Not bad, could be better",2025-10-20 01:11:48.394649
+42,9,45,5,"Average product, nothing special",2025-09-26 01:11:48.394649
+43,9,9,5,Good quality and fast delivery,2025-10-06 01:11:48.394649
+44,9,12,4,Excellent value for money,2025-09-27 01:11:48.394649
+45,9,13,1,Good quality and fast delivery,2025-10-06 01:11:48.394649
+46,9,33,4,Perfect for my needs,2025-10-17 01:11:48.394649
+47,9,31,4,Disappointed with the quality,2025-10-18 01:11:48.394649
+48,10,9,3,"Not bad, could be better",2025-10-22 01:11:48.394649
+49,10,28,5,Good quality and fast delivery,2025-10-05 01:11:48.394649
+50,10,39,5,Perfect for my needs,2025-10-02 01:11:48.394649
+51,10,20,4,"Average product, nothing special",2025-10-10 01:11:48.394649
+52,10,25,5,"Not bad, could be better",2025-10-15 01:11:48.394649
+53,10,8,4,Perfect for my needs,2025-09-25 01:11:48.394649
+54,10,7,4,Outstanding quality and service,2025-09-23 01:11:48.394649
+55,11,29,5,Good quality and fast delivery,2025-09-28 01:11:48.394649
+56,11,21,5,Perfect for my needs,2025-10-04 01:11:48.394649
+57,11,23,4,Disappointed with the quality,2025-10-13 01:11:48.394649
+58,11,49,3,Perfect for my needs,2025-10-03 01:11:48.394649
+59,11,37,4,Good quality and fast delivery,2025-10-09 01:11:48.394649
+60,11,20,2,"Not bad, could be better",2025-10-06 01:11:48.394649
+61,11,46,4,Excellent value for money,2025-09-27 01:11:48.394649
+62,11,8,2,Good quality and fast delivery,2025-10-22 01:11:48.394649
+63,12,21,4,"Average product, nothing special",2025-10-13 01:11:48.394649
+64,12,11,5,Excellent value for money,2025-10-07 01:11:48.394649
+65,12,32,3,Outstanding quality and service,2025-10-22 01:11:48.394649
+66,12,19,4,Disappointed with the quality,2025-10-01 01:11:48.394649
+67,12,41,5,Perfect for my needs,2025-09-24 01:11:48.394649
+68,12,1,3,Excellent value for money,2025-09-30 01:11:48.394649
+69,12,31,3,Excellent value for money,2025-10-07 01:11:48.394649
+70,12,36,5,"Great product, highly recommend!",2025-09-25 01:11:48.394649
+71,13,13,5,Disappointed with the quality,2025-09-25 01:11:48.394649
+72,13,16,3,Perfect for my needs,2025-10-14 01:11:48.394649
+73,13,24,3,Disappointed with the quality,2025-10-20 01:11:48.394649
+74,13,40,1,"Great product, highly recommend!",2025-10-09 01:11:48.394649
+75,13,27,3,Outstanding quality and service,2025-09-24 01:11:48.394649
+76,14,21,5,"Average product, nothing special",2025-09-25 01:11:48.394649
+77,14,29,5,Disappointed with the quality,2025-09-28 01:11:48.394649
+78,14,43,3,Perfect for my needs,2025-10-17 01:11:48.394649
+79,14,36,5,"Average product, nothing special",2025-10-06 01:11:48.394649
+80,14,12,3,Outstanding quality and service,2025-10-02 01:11:48.394649
+81,14,7,2,Outstanding quality and service,2025-10-16 01:11:48.394649
+82,14,12,5,"Average product, nothing special",2025-10-20 01:11:48.394649
+83,15,27,3,Disappointed with the quality,2025-09-30 01:11:48.394649
+84,15,25,1,Disappointed with the quality,2025-10-15 01:11:48.394649
+85,15,30,3,Good quality and fast delivery,2025-09-25 01:11:48.394649
+86,15,28,3,Good quality and fast delivery,2025-10-10 01:11:48.394649
+87,15,36,5,Outstanding quality and service,2025-10-17 01:11:48.394649
+88,15,12,5,Outstanding quality and service,2025-10-04 01:11:48.394649
+89,16,8,5,Outstanding quality and service,2025-09-25 01:11:48.394649
+90,16,23,5,Good quality and fast delivery,2025-10-02 01:11:48.394649
+91,16,25,4,"Great product, highly recommend!",2025-10-22 01:11:48.394649
+92,16,39,5,"Average product, nothing special",2025-09-26 01:11:48.394649
+93,17,19,5,"Not bad, could be better",2025-09-23 01:11:48.394649
+94,17,43,1,"Average product, nothing special",2025-10-20 01:11:48.394649
+95,17,39,5,"Great product, highly recommend!",2025-10-09 01:11:48.394649
+96,18,19,5,Excellent value for money,2025-10-20 01:11:48.394649
+97,18,14,4,Outstanding quality and service,2025-10-05 01:11:48.394649
+98,18,43,5,Good quality and fast delivery,2025-10-18 01:11:48.394649
+99,19,21,5,Good quality and fast delivery,2025-09-25 01:11:48.394649
+100,19,17,5,"Average product, nothing special",2025-10-14 01:11:48.394649
+101,19,39,5,Perfect for my needs,2025-10-21 01:11:48.394649
+102,20,34,4,Good quality and fast delivery,2025-10-09 01:11:48.394649
+103,20,34,1,"Not bad, could be better",2025-09-26 01:11:48.394649
+104,20,45,5,Excellent value for money,2025-09-25 01:11:48.394649
+105,20,2,1,Outstanding quality and service,2025-10-05 01:11:48.394649
+106,20,5,3,"Not bad, could be better",2025-10-15 01:11:48.394649
+107,20,8,3,"Average product, nothing special",2025-10-13 01:11:48.394649
+108,21,13,5,Perfect for my needs,2025-09-27 01:11:48.394649
+109,21,8,5,Excellent value for money,2025-10-06 01:11:48.394649
+110,21,5,2,Excellent value for money,2025-10-11 01:11:48.394649
+111,21,38,3,Perfect for my needs,2025-10-09 01:11:48.394649
+112,21,38,1,"Average product, nothing special",2025-10-09 01:11:48.394649
+113,21,20,2,"Average product, nothing special",2025-10-02 01:11:48.394649
+114,21,48,3,Excellent value for money,2025-10-18 01:11:48.394649
+115,22,47,5,Good quality and fast delivery,2025-10-01 01:11:48.394649
+116,22,14,4,"Great product, highly recommend!",2025-10-07 01:11:48.394649
+117,22,26,2,Excellent value for money,2025-10-18 01:11:48.394649
+118,22,30,5,Disappointed with the quality,2025-10-11 01:11:48.394649
+119,23,34,5,Outstanding quality and service,2025-10-13 01:11:48.394649
+120,23,42,3,Good quality and fast delivery,2025-10-13 01:11:48.394649
+121,23,47,4,Excellent value for money,2025-10-06 01:11:48.394649
+122,23,5,5,Outstanding quality and service,2025-10-19 01:11:48.394649
+123,23,12,4,"Great product, highly recommend!",2025-10-20 01:11:48.394649
+124,23,50,4,"Great product, highly recommend!",2025-10-08 01:11:48.394649
+125,23,18,2,"Average product, nothing special",2025-10-21 01:11:48.394649
+126,24,45,5,Outstanding quality and service,2025-10-17 01:11:48.394649
+127,24,49,3,Perfect for my needs,2025-10-12 01:11:48.394649
+128,24,15,4,"Not bad, could be better",2025-09-30 01:11:48.394649
+129,24,31,2,"Average product, nothing special",2025-09-25 01:11:48.394649
+130,24,9,3,Outstanding quality and service,2025-10-20 01:11:48.394649
+131,25,8,4,Perfect for my needs,2025-10-09 01:11:48.394649
+132,25,43,1,Excellent value for money,2025-10-09 01:11:48.394649
+133,25,37,4,Disappointed with the quality,2025-10-09 01:11:48.394649
+134,25,36,4,Outstanding quality and service,2025-10-03 01:11:48.394649
+135,26,6,3,"Great product, highly recommend!",2025-10-09 01:11:48.394649
+136,26,29,3,Outstanding quality and service,2025-09-26 01:11:48.394649
+137,26,11,4,Good quality and fast delivery,2025-10-06 01:11:48.394649
+138,27,48,4,"Great product, highly recommend!",2025-10-20 01:11:48.394649
+139,27,42,3,Perfect for my needs,2025-09-26 01:11:48.394649
+140,27,29,2,"Not bad, could be better",2025-09-23 01:11:48.394649
+141,27,49,5,"Great product, highly recommend!",2025-09-23 01:11:48.394649
+142,27,5,5,"Average product, nothing special",2025-09-23 01:11:48.394649
+143,28,39,2,Perfect for my needs,2025-09-29 01:11:48.394649
+144,28,24,2,"Not bad, could be better",2025-10-10 01:11:48.394649
+145,28,50,5,Excellent value for money,2025-10-08 01:11:48.394649
+146,28,26,4,Excellent value for money,2025-10-04 01:11:48.394649
+147,28,30,2,Disappointed with the quality,2025-10-13 01:11:48.394649
+148,28,22,5,Outstanding quality and service,2025-10-13 01:11:48.394649
+149,28,17,3,Excellent value for money,2025-10-18 01:11:48.394649
+150,29,31,4,Excellent value for money,2025-10-21 01:11:48.394649
+151,29,32,3,Excellent value for money,2025-10-13 01:11:48.394649
+152,29,36,4,Good quality and fast delivery,2025-10-18 01:11:48.394649
+153,29,19,4,"Average product, nothing special",2025-09-26 01:11:48.394649
+154,29,42,4,"Great product, highly recommend!",2025-10-01 01:11:48.394649
+155,29,8,4,Outstanding quality and service,2025-10-21 01:11:48.394649
+156,29,12,5,"Average product, nothing special",2025-10-14 01:11:48.394649
+157,30,41,3,"Average product, nothing special",2025-10-10 01:11:48.394649
+158,30,31,4,"Average product, nothing special",2025-10-17 01:11:48.394649
+159,30,12,5,Excellent value for money,2025-10-15 01:11:48.394649
+160,30,34,4,Disappointed with the quality,2025-10-04 01:11:48.394649
+161,31,13,2,"Not bad, could be better",2025-10-21 01:11:48.394649
+162,31,39,5,"Average product, nothing special",2025-09-30 01:11:48.394649
+163,31,8,4,Excellent value for money,2025-10-06 01:11:48.395650
+164,31,28,2,Perfect for my needs,2025-10-08 01:11:48.395650
+165,32,27,5,Good quality and fast delivery,2025-09-29 01:11:48.395650
+166,32,3,4,Disappointed with the quality,2025-10-05 01:11:48.395650
+167,32,12,2,Good quality and fast delivery,2025-10-19 01:11:48.395650
+168,32,12,3,"Average product, nothing special",2025-09-25 01:11:48.395650
+169,32,9,4,"Great product, highly recommend!",2025-10-08 01:11:48.395650
+170,33,46,3,Perfect for my needs,2025-10-12 01:11:48.395650
+171,33,14,3,Disappointed with the quality,2025-10-21 01:11:48.395650
+172,33,23,1,Good quality and fast delivery,2025-09-27 01:11:48.395650
+173,34,44,5,"Average product, nothing special",2025-10-06 01:11:48.395650
+174,34,18,3,"Average product, nothing special",2025-09-24 01:11:48.395650
+175,34,30,3,Disappointed with the quality,2025-10-22 01:11:48.395650
+176,34,40,5,Good quality and fast delivery,2025-09-23 01:11:48.395650
+177,34,26,5,"Average product, nothing special",2025-10-15 01:11:48.395650
+178,34,40,4,"Not bad, could be better",2025-10-05 01:11:48.395650
+179,35,34,2,Excellent value for money,2025-10-01 01:11:48.395650
+180,35,34,5,Outstanding quality and service,2025-09-24 01:11:48.395650
+181,35,32,3,Disappointed with the quality,2025-10-07 01:11:48.395650
+182,36,32,2,"Great product, highly recommend!",2025-10-07 01:11:48.395650
+183,36,39,5,"Great product, highly recommend!",2025-09-30 01:11:48.395650
+184,36,34,2,Good quality and fast delivery,2025-10-22 01:11:48.395650
+185,36,35,5,Disappointed with the quality,2025-10-13 01:11:48.395650
+186,36,6,3,Disappointed with the quality,2025-09-26 01:11:48.395650
+187,37,34,3,Good quality and fast delivery,2025-10-12 01:11:48.395650
+188,37,16,5,Good quality and fast delivery,2025-09-23 01:11:48.395650
+189,37,26,4,Good quality and fast delivery,2025-10-10 01:11:48.395650
+190,37,40,5,Disappointed with the quality,2025-10-10 01:11:48.395650
+191,37,17,5,Good quality and fast delivery,2025-09-27 01:11:48.395650
+192,37,31,4,Good quality and fast delivery,2025-09-24 01:11:48.395650
+193,37,27,3,Perfect for my needs,2025-09-28 01:11:48.395650
+194,38,35,3,Excellent value for money,2025-09-28 01:11:48.395650
+195,38,30,2,Good quality and fast delivery,2025-10-04 01:11:48.395650
+196,38,10,5,"Great product, highly recommend!",2025-10-15 01:11:48.395650
+197,38,49,5,Disappointed with the quality,2025-10-16 01:11:48.395650
+198,38,18,5,Outstanding quality and service,2025-10-08 01:11:48.395650
+199,39,26,4,"Great product, highly recommend!",2025-10-02 01:11:48.395650
+200,39,15,3,Perfect for my needs,2025-09-26 01:11:48.395650
+201,39,15,4,Disappointed with the quality,2025-10-12 01:11:48.395650
+202,39,27,5,Good quality and fast delivery,2025-10-13 01:11:48.395650
+203,39,34,5,Excellent value for money,2025-10-14 01:11:48.395650
+204,39,48,5,"Great product, highly recommend!",2025-10-17 01:11:48.395650
+205,39,29,1,Outstanding quality and service,2025-10-01 01:11:48.395650
+206,39,22,4,"Great product, highly recommend!",2025-10-16 01:11:48.395650
+207,40,26,4,Good quality and fast delivery,2025-10-18 01:11:48.395650
+208,40,14,5,Excellent value for money,2025-10-18 01:11:48.395650
+209,40,25,5,"Not bad, could be better",2025-10-20 01:11:48.395650
+210,40,39,4,Disappointed with the quality,2025-10-15 01:11:48.395650
+211,40,43,1,"Great product, highly recommend!",2025-10-15 01:11:48.395650
+212,40,27,5,Excellent value for money,2025-10-02 01:11:48.395650
+213,40,34,4,"Not bad, could be better",2025-10-07 01:11:48.395650
+214,41,28,1,Disappointed with the quality,2025-09-28 01:11:48.395650
+215,41,45,3,"Average product, nothing special",2025-09-23 01:11:48.395650
+216,41,31,3,"Not bad, could be better",2025-10-19 01:11:48.395650
+217,41,20,5,"Average product, nothing special",2025-10-11 01:11:48.395650
+218,41,37,4,"Average product, nothing special",2025-10-19 01:11:48.395650
+219,41,47,4,Excellent value for money,2025-10-06 01:11:48.395650
+220,42,28,4,"Great product, highly recommend!",2025-10-21 01:11:48.395650
+221,42,19,3,"Great product, highly recommend!",2025-10-21 01:11:48.395650
+222,42,1,2,"Not bad, could be better",2025-10-05 01:11:48.395650
+223,43,7,5,Perfect for my needs,2025-10-07 01:11:48.395650
+224,43,33,4,Disappointed with the quality,2025-10-04 01:11:48.395650
+225,43,12,3,Disappointed with the quality,2025-10-22 01:11:48.395650
+226,43,20,4,Good quality and fast delivery,2025-09-28 01:11:48.395650
+227,43,12,5,Good quality and fast delivery,2025-09-24 01:11:48.395650
+228,43,25,5,"Great product, highly recommend!",2025-10-22 01:11:48.395650
+229,43,44,5,Outstanding quality and service,2025-09-25 01:11:48.395650
+230,44,46,4,"Great product, highly recommend!",2025-09-30 01:11:48.395650
+231,44,32,4,"Great product, highly recommend!",2025-09-30 01:11:48.395650
+232,44,32,5,Disappointed with the quality,2025-10-13 01:11:48.395650
+233,45,19,4,Outstanding quality and service,2025-10-15 01:11:48.395650
+234,45,34,5,Perfect for my needs,2025-09-25 01:11:48.395650
+235,45,7,4,Disappointed with the quality,2025-10-02 01:11:48.395650
+236,45,13,2,"Not bad, could be better",2025-09-23 01:11:48.395650
+237,45,38,3,"Average product, nothing special",2025-10-20 01:11:48.395650
+238,45,1,4,Outstanding quality and service,2025-09-30 01:11:48.395650
+239,45,8,5,"Average product, nothing special",2025-10-14 01:11:48.395650
+240,45,16,5,"Not bad, could be better",2025-10-21 01:11:48.395650
+241,46,11,4,"Average product, nothing special",2025-10-22 01:11:48.395650
+242,46,7,3,Excellent value for money,2025-10-03 01:11:48.395650
+243,46,16,5,"Not bad, could be better",2025-10-12 01:11:48.395650
+244,46,42,5,Outstanding quality and service,2025-10-03 01:11:48.395650
+245,46,20,3,"Average product, nothing special",2025-10-08 01:11:48.395650
+246,46,19,5,Excellent value for money,2025-10-07 01:11:48.395650
+247,46,24,5,Good quality and fast delivery,2025-09-26 01:11:48.395650
+248,47,30,4,"Not bad, could be better",2025-10-10 01:11:48.395650
+249,47,43,2,Disappointed with the quality,2025-09-27 01:11:48.395650
+250,47,39,5,"Not bad, could be better",2025-10-11 01:11:48.395650
+251,47,46,3,Good quality and fast delivery,2025-09-29 01:11:48.395650
+252,47,17,3,"Average product, nothing special",2025-10-08 01:11:48.395650
+253,47,1,5,Disappointed with the quality,2025-09-30 01:11:48.395650
+254,47,1,5,Perfect for my needs,2025-10-21 01:11:48.395650
+255,47,46,1,Perfect for my needs,2025-10-03 01:11:48.395650
+256,48,48,5,Outstanding quality and service,2025-10-14 01:11:48.395650
+257,48,27,5,"Average product, nothing special",2025-10-03 01:11:48.395650
+258,48,50,2,Excellent value for money,2025-09-24 01:11:48.395650
+259,48,32,4,Perfect for my needs,2025-10-20 01:11:48.395650
+260,48,34,5,Excellent value for money,2025-09-29 01:11:48.395650
+261,48,40,5,Excellent value for money,2025-10-09 01:11:48.395650
+262,48,24,4,Disappointed with the quality,2025-10-09 01:11:48.395650
+263,49,29,2,Excellent value for money,2025-10-06 01:11:48.395650
+264,49,7,5,Good quality and fast delivery,2025-10-11 01:11:48.395650
+265,49,28,3,Excellent value for money,2025-10-13 01:11:48.395650
+266,49,1,3,"Average product, nothing special",2025-09-28 01:11:48.395650
+267,49,35,3,Excellent value for money,2025-10-07 01:11:48.395650
+268,50,32,5,Disappointed with the quality,2025-10-15 01:11:48.395650
+269,50,11,5,"Not bad, could be better",2025-09-24 01:11:48.395650
+270,50,21,3,Perfect for my needs,2025-10-16 01:11:48.395650
+271,51,20,5,Good quality and fast delivery,2025-10-06 01:11:48.395650
+272,51,31,3,Outstanding quality and service,2025-10-19 01:11:48.395650
+273,51,1,5,"Not bad, could be better",2025-09-25 01:11:48.395650
+274,51,4,5,Disappointed with the quality,2025-10-15 01:11:48.395650
+275,52,5,2,Perfect for my needs,2025-10-22 01:11:48.395650
+276,52,30,5,Disappointed with the quality,2025-10-18 01:11:48.395650
+277,52,50,1,"Not bad, could be better",2025-10-05 01:11:48.395650
+278,52,20,5,Outstanding quality and service,2025-09-23 01:11:48.395650
+279,52,17,5,Outstanding quality and service,2025-10-02 01:11:48.395650
+280,52,49,5,Disappointed with the quality,2025-10-18 01:11:48.395650
+281,52,16,3,"Not bad, could be better",2025-10-13 01:11:48.395650
+282,52,26,4,"Great product, highly recommend!",2025-10-09 01:11:48.395650
+283,53,34,3,"Not bad, could be better",2025-10-19 01:11:48.395650
+284,53,26,4,Perfect for my needs,2025-10-10 01:11:48.395650
+285,53,19,3,Excellent value for money,2025-10-17 01:11:48.395650
+286,53,6,5,"Great product, highly recommend!",2025-10-02 01:11:48.395650
+287,53,42,3,"Not bad, could be better",2025-10-04 01:11:48.395650
+288,53,29,4,"Not bad, could be better",2025-10-21 01:11:48.395650
+289,53,38,2,Excellent value for money,2025-10-09 01:11:48.395650
+290,53,34,3,Excellent value for money,2025-10-21 01:11:48.395650
+291,54,8,4,"Not bad, could be better",2025-09-26 01:11:48.395650
+292,54,13,4,"Average product, nothing special",2025-09-28 01:11:48.395650
+293,54,28,3,"Not bad, could be better",2025-09-23 01:11:48.395650
+294,54,26,3,Outstanding quality and service,2025-09-23 01:11:48.395650
+295,54,13,4,Excellent value for money,2025-09-28 01:11:48.395650
+296,54,30,5,"Great product, highly recommend!",2025-10-22 01:11:48.395650
+297,55,2,3,Good quality and fast delivery,2025-09-28 01:11:48.395650
+298,55,22,5,Excellent value for money,2025-10-11 01:11:48.395650
+299,55,4,4,"Not bad, could be better",2025-09-26 01:11:48.395650
+300,55,25,5,"Average product, nothing special",2025-10-08 01:11:48.395650
+301,55,1,5,Excellent value for money,2025-09-24 01:11:48.395650
+302,55,38,2,Disappointed with the quality,2025-10-18 01:11:48.395650
+303,56,38,4,"Great product, highly recommend!",2025-10-07 01:11:48.395650
+304,56,3,4,Disappointed with the quality,2025-10-16 01:11:48.395650
+305,56,15,5,Disappointed with the quality,2025-10-16 01:11:48.395650
+306,56,35,5,"Not bad, could be better",2025-10-07 01:11:48.395650
+307,56,39,5,Excellent value for money,2025-10-08 01:11:48.395650
+308,56,9,4,Perfect for my needs,2025-10-12 01:11:48.395650
+309,57,10,5,"Great product, highly recommend!",2025-10-21 01:11:48.395650
+310,57,26,4,Perfect for my needs,2025-10-06 01:11:48.396652
+311,57,38,5,Disappointed with the quality,2025-10-02 01:11:48.396652
+312,57,14,4,"Average product, nothing special",2025-10-06 01:11:48.396652
+313,57,23,5,"Not bad, could be better",2025-10-04 01:11:48.396652
+314,57,11,4,"Great product, highly recommend!",2025-09-26 01:11:48.396652
+315,57,19,2,"Average product, nothing special",2025-10-14 01:11:48.396652
+316,57,8,2,Outstanding quality and service,2025-09-26 01:11:48.396652
+317,58,6,4,Perfect for my needs,2025-10-06 01:11:48.396652
+318,58,9,5,"Great product, highly recommend!",2025-10-19 01:11:48.396652
+319,58,34,4,Good quality and fast delivery,2025-09-24 01:11:48.396652
+320,58,48,5,"Average product, nothing special",2025-10-07 01:11:48.396652
+321,58,24,3,Perfect for my needs,2025-10-13 01:11:48.396652
+322,58,41,5,"Not bad, could be better",2025-09-23 01:11:48.396652
+323,58,49,3,"Not bad, could be better",2025-09-25 01:11:48.396652
+324,58,5,4,Outstanding quality and service,2025-09-23 01:11:48.396652
+325,59,7,3,Disappointed with the quality,2025-10-14 01:11:48.396652
+326,59,24,1,Disappointed with the quality,2025-10-19 01:11:48.396652
+327,59,10,5,Outstanding quality and service,2025-10-18 01:11:48.396652
+328,59,16,5,Good quality and fast delivery,2025-10-11 01:11:48.396652
+329,59,15,4,Perfect for my needs,2025-10-12 01:11:48.396652
+330,59,38,5,"Great product, highly recommend!",2025-10-02 01:11:48.396652
+331,59,41,5,Disappointed with the quality,2025-10-21 01:11:48.396652
+332,59,10,5,Good quality and fast delivery,2025-10-01 01:11:48.396652
+333,60,19,3,Disappointed with the quality,2025-10-06 01:11:48.396652
+334,60,50,5,Good quality and fast delivery,2025-10-17 01:11:48.396652
+335,60,47,2,Disappointed with the quality,2025-10-07 01:11:48.396652
+336,61,25,5,Outstanding quality and service,2025-09-27 01:11:48.396652
+337,61,33,5,"Great product, highly recommend!",2025-10-07 01:11:48.396652
+338,61,38,5,Disappointed with the quality,2025-10-17 01:11:48.396652
+339,61,15,5,"Not bad, could be better",2025-10-21 01:11:48.396652
+340,62,42,4,"Average product, nothing special",2025-09-29 01:11:48.396652
+341,62,42,3,Outstanding quality and service,2025-09-23 01:11:48.396652
+342,62,14,3,Disappointed with the quality,2025-10-19 01:11:48.396652
+343,62,33,5,"Average product, nothing special",2025-09-29 01:11:48.396652
+344,62,30,5,Good quality and fast delivery,2025-10-19 01:11:48.396652
+345,63,7,5,Disappointed with the quality,2025-10-09 01:11:48.396652
+346,63,47,2,Perfect for my needs,2025-10-14 01:11:48.396652
+347,63,36,3,Excellent value for money,2025-10-02 01:11:48.396652
+348,64,26,4,"Not bad, could be better",2025-10-06 01:11:48.396652
+349,64,24,4,Perfect for my needs,2025-10-13 01:11:48.396652
+350,64,43,5,"Great product, highly recommend!",2025-10-19 01:11:48.396652
+351,64,31,4,Perfect for my needs,2025-10-20 01:11:48.396652
+352,65,13,5,"Not bad, could be better",2025-10-21 01:11:48.396652
+353,65,23,3,"Not bad, could be better",2025-10-19 01:11:48.396652
+354,65,11,4,Good quality and fast delivery,2025-09-27 01:11:48.396652
+355,65,44,4,"Great product, highly recommend!",2025-10-02 01:11:48.396652
+356,65,32,4,"Average product, nothing special",2025-10-18 01:11:48.396652
+357,65,45,3,"Average product, nothing special",2025-10-07 01:11:48.396652
+358,65,45,5,Excellent value for money,2025-10-22 01:11:48.396652
+359,65,38,1,Good quality and fast delivery,2025-10-08 01:11:48.396652
+360,66,37,3,"Average product, nothing special",2025-09-28 01:11:48.396652
+361,66,34,3,Perfect for my needs,2025-09-25 01:11:48.396652
+362,66,40,5,"Average product, nothing special",2025-10-17 01:11:48.396652
+363,66,21,5,"Not bad, could be better",2025-10-04 01:11:48.396652
+364,66,29,4,"Great product, highly recommend!",2025-10-03 01:11:48.396652
+365,66,7,5,Good quality and fast delivery,2025-10-03 01:11:48.396652
+366,66,6,1,"Great product, highly recommend!",2025-10-19 01:11:48.396652
+367,66,39,4,Outstanding quality and service,2025-10-21 01:11:48.396652
+368,67,27,2,Good quality and fast delivery,2025-10-06 01:11:48.396652
+369,67,37,5,Disappointed with the quality,2025-09-27 01:11:48.396652
+370,67,13,1,Disappointed with the quality,2025-10-12 01:11:48.396652
+371,67,26,5,Disappointed with the quality,2025-10-16 01:11:48.396652
+372,67,49,5,"Average product, nothing special",2025-10-18 01:11:48.396652
+373,67,37,5,"Great product, highly recommend!",2025-10-18 01:11:48.396652
+374,68,42,4,"Average product, nothing special",2025-10-10 01:11:48.396652
+375,68,26,4,"Not bad, could be better",2025-09-27 01:11:48.396652
+376,68,35,5,Outstanding quality and service,2025-09-28 01:11:48.396652
+377,68,27,3,"Average product, nothing special",2025-10-06 01:11:48.396652
+378,68,4,2,"Not bad, could be better",2025-09-26 01:11:48.396652
+379,68,8,4,"Great product, highly recommend!",2025-09-29 01:11:48.396652
+380,68,33,4,Good quality and fast delivery,2025-10-05 01:11:48.396652
+381,69,19,2,"Average product, nothing special",2025-10-16 01:11:48.396652
+382,69,46,2,Disappointed with the quality,2025-10-18 01:11:48.396652
+383,69,9,2,"Not bad, could be better",2025-10-13 01:11:48.396652
+384,69,37,1,Outstanding quality and service,2025-10-14 01:11:48.396652
+385,69,46,3,Disappointed with the quality,2025-10-07 01:11:48.396652
+386,69,45,5,Disappointed with the quality,2025-09-30 01:11:48.396652
+387,70,18,5,Disappointed with the quality,2025-10-03 01:11:48.396652
+388,70,43,2,Excellent value for money,2025-10-08 01:11:48.396652
+389,70,46,5,Perfect for my needs,2025-10-13 01:11:48.396652
+390,70,26,2,"Average product, nothing special",2025-09-28 01:11:48.396652
+391,70,17,4,Good quality and fast delivery,2025-09-28 01:11:48.396652
+392,70,23,5,Excellent value for money,2025-10-04 01:11:48.396652
+393,70,42,4,"Not bad, could be better",2025-10-10 01:11:48.396652
+394,70,32,5,Disappointed with the quality,2025-10-04 01:11:48.396652
+395,71,21,3,Excellent value for money,2025-10-09 01:11:48.396652
+396,71,34,3,Disappointed with the quality,2025-10-06 01:11:48.396652
+397,71,41,4,Disappointed with the quality,2025-10-08 01:11:48.396652
+398,71,19,5,Excellent value for money,2025-10-16 01:11:48.396652
+399,71,8,4,Outstanding quality and service,2025-10-14 01:11:48.396652
+400,71,12,3,"Not bad, could be better",2025-10-07 01:11:48.396652
+401,71,47,5,Disappointed with the quality,2025-09-28 01:11:48.396652
+402,72,1,2,"Great product, highly recommend!",2025-10-22 01:11:48.396652
+403,72,36,4,Perfect for my needs,2025-10-12 01:11:48.396652
+404,72,28,4,Perfect for my needs,2025-10-19 01:11:48.396652
+405,72,20,4,Disappointed with the quality,2025-09-29 01:11:48.396652
+406,72,16,5,Outstanding quality and service,2025-10-05 01:11:48.396652
+407,73,2,2,Disappointed with the quality,2025-10-08 01:11:48.396652
+408,73,2,4,"Average product, nothing special",2025-09-24 01:11:48.396652
+409,73,10,4,Outstanding quality and service,2025-10-07 01:11:48.396652
+410,73,34,4,Disappointed with the quality,2025-10-20 01:11:48.396652
+411,73,23,3,Outstanding quality and service,2025-09-30 01:11:48.396652
+412,73,15,5,Disappointed with the quality,2025-09-27 01:11:48.396652
+413,73,38,3,Disappointed with the quality,2025-10-08 01:11:48.396652
+414,74,17,4,Good quality and fast delivery,2025-09-23 01:11:48.396652
+415,74,19,2,Disappointed with the quality,2025-10-11 01:11:48.396652
+416,74,37,5,Disappointed with the quality,2025-09-30 01:11:48.396652
+417,74,35,4,"Not bad, could be better",2025-10-16 01:11:48.396652
+418,74,27,1,Good quality and fast delivery,2025-10-05 01:11:48.396652
+419,74,27,1,"Great product, highly recommend!",2025-10-21 01:11:48.396652
+420,74,21,4,Disappointed with the quality,2025-10-13 01:11:48.396652
+421,74,48,4,Perfect for my needs,2025-10-05 01:11:48.396652
+422,75,43,4,Disappointed with the quality,2025-09-27 01:11:48.396652
+423,75,1,2,Perfect for my needs,2025-09-30 01:11:48.396652
+424,75,14,5,Outstanding quality and service,2025-10-14 01:11:48.396652
+425,75,45,5,Excellent value for money,2025-09-23 01:11:48.396652
+426,75,3,5,Perfect for my needs,2025-10-18 01:11:48.396652
+427,75,3,1,Good quality and fast delivery,2025-10-12 01:11:48.396652
+428,76,10,5,"Not bad, could be better",2025-10-12 01:11:48.396652
+429,76,35,1,Disappointed with the quality,2025-10-19 01:11:48.396652
+430,76,26,4,Excellent value for money,2025-10-01 01:11:48.396652
+431,76,31,3,Disappointed with the quality,2025-10-20 01:11:48.396652
+432,76,9,1,Good quality and fast delivery,2025-10-18 01:11:48.396652
+433,76,40,3,"Not bad, could be better",2025-09-30 01:11:48.396652
+434,77,5,5,Good quality and fast delivery,2025-10-06 01:11:48.396652
+435,77,44,4,Disappointed with the quality,2025-10-06 01:11:48.396652
+436,77,37,4,Perfect for my needs,2025-10-07 01:11:48.396652
+437,77,35,1,Excellent value for money,2025-09-24 01:11:48.396652
+438,77,42,4,"Great product, highly recommend!",2025-10-16 01:11:48.396652
+439,77,41,4,Outstanding quality and service,2025-09-30 01:11:48.396652
+440,77,14,1,"Average product, nothing special",2025-09-30 01:11:48.396652
+441,77,18,1,"Great product, highly recommend!",2025-10-15 01:11:48.396652
+442,78,39,4,"Not bad, could be better",2025-10-19 01:11:48.396652
+443,78,47,4,Excellent value for money,2025-10-17 01:11:48.396652
+444,78,19,5,"Average product, nothing special",2025-10-11 01:11:48.396652
+445,78,39,5,Good quality and fast delivery,2025-10-10 01:11:48.396652
+446,78,6,3,Disappointed with the quality,2025-10-10 01:11:48.397650
+447,78,22,2,"Average product, nothing special",2025-10-18 01:11:48.397650
+448,78,6,3,"Great product, highly recommend!",2025-10-22 01:11:48.397650
+449,79,18,5,Outstanding quality and service,2025-09-24 01:11:48.397650
+450,79,14,4,Perfect for my needs,2025-10-06 01:11:48.397650
+451,79,49,5,"Great product, highly recommend!",2025-10-19 01:11:48.397650
+452,79,29,5,"Not bad, could be better",2025-10-08 01:11:48.397650
+453,79,32,4,Good quality and fast delivery,2025-10-06 01:11:48.397650
+454,79,14,4,Outstanding quality and service,2025-10-05 01:11:48.397650
+455,79,13,5,Disappointed with the quality,2025-10-17 01:11:48.397650
+456,80,7,3,"Great product, highly recommend!",2025-10-13 01:11:48.397650
+457,80,7,5,Excellent value for money,2025-10-22 01:11:48.397650
+458,80,18,4,Perfect for my needs,2025-09-29 01:11:48.397650
+459,81,4,1,Good quality and fast delivery,2025-10-15 01:11:48.397650
+460,81,32,5,"Not bad, could be better",2025-10-16 01:11:48.397650
+461,81,9,3,Good quality and fast delivery,2025-10-21 01:11:48.397650
+462,81,21,4,"Great product, highly recommend!",2025-10-18 01:11:48.397650
+463,81,32,5,Excellent value for money,2025-10-05 01:11:48.397650
+464,81,6,5,Excellent value for money,2025-09-25 01:11:48.397650
+465,82,22,1,"Average product, nothing special",2025-10-13 01:11:48.397650
+466,82,12,5,Perfect for my needs,2025-10-08 01:11:48.397650
+467,82,45,5,"Not bad, could be better",2025-10-06 01:11:48.397650
+468,82,3,5,"Not bad, could be better",2025-09-30 01:11:48.397650
+469,82,3,5,Outstanding quality and service,2025-10-06 01:11:48.397650
+470,83,43,2,Outstanding quality and service,2025-10-19 01:11:48.397650
+471,83,48,3,Good quality and fast delivery,2025-09-25 01:11:48.397650
+472,83,49,5,"Average product, nothing special",2025-09-27 01:11:48.397650
+473,83,47,5,Perfect for my needs,2025-09-26 01:11:48.397650
+474,83,21,5,Outstanding quality and service,2025-10-17 01:11:48.397650
+475,83,1,5,Excellent value for money,2025-10-08 01:11:48.397650
+476,83,13,3,"Not bad, could be better",2025-09-27 01:11:48.397650
+477,84,34,5,Outstanding quality and service,2025-10-06 01:11:48.397650
+478,84,14,2,Disappointed with the quality,2025-09-28 01:11:48.397650
+479,84,17,4,Disappointed with the quality,2025-10-22 01:11:48.397650
+480,84,39,3,Excellent value for money,2025-10-01 01:11:48.397650
+481,84,50,3,Excellent value for money,2025-10-03 01:11:48.397650
+482,84,22,4,"Not bad, could be better",2025-09-30 01:11:48.397650
+483,85,37,4,Excellent value for money,2025-09-29 01:11:48.397650
+484,85,32,4,"Average product, nothing special",2025-10-21 01:11:48.397650
+485,85,36,5,"Great product, highly recommend!",2025-10-17 01:11:48.397650
+486,86,36,4,"Great product, highly recommend!",2025-10-19 01:11:48.397650
+487,86,38,3,Outstanding quality and service,2025-10-18 01:11:48.397650
+488,86,25,3,Disappointed with the quality,2025-09-27 01:11:48.397650
+489,87,7,4,Outstanding quality and service,2025-10-14 01:11:48.397650
+490,87,17,5,"Not bad, could be better",2025-10-08 01:11:48.397650
+491,87,47,4,Excellent value for money,2025-10-11 01:11:48.397650
+492,87,47,4,"Not bad, could be better",2025-09-23 01:11:48.397650
+493,87,23,1,Outstanding quality and service,2025-10-02 01:11:48.397650
+494,87,45,5,"Great product, highly recommend!",2025-10-03 01:11:48.397650
+495,88,2,5,Good quality and fast delivery,2025-10-06 01:11:48.397650
+496,88,25,3,"Not bad, could be better",2025-10-18 01:11:48.397650
+497,88,3,5,Excellent value for money,2025-09-29 01:11:48.397650
+498,88,43,1,Disappointed with the quality,2025-10-17 01:11:48.397650
+499,88,42,4,"Average product, nothing special",2025-10-05 01:11:48.397650
+500,89,16,5,"Not bad, could be better",2025-10-12 01:11:48.397650
+501,89,23,2,"Not bad, could be better",2025-10-15 01:11:48.397650
+502,89,3,5,Outstanding quality and service,2025-09-24 01:11:48.397650
+503,90,31,3,"Not bad, could be better",2025-10-11 01:11:48.397650
+504,90,11,3,Excellent value for money,2025-10-07 01:11:48.397650
+505,90,44,4,Good quality and fast delivery,2025-10-10 01:11:48.397650
+506,90,5,5,"Great product, highly recommend!",2025-10-19 01:11:48.397650
+507,90,46,4,Perfect for my needs,2025-09-23 01:11:48.397650
+508,90,34,5,Perfect for my needs,2025-10-05 01:11:48.397650
+509,90,12,3,"Average product, nothing special",2025-09-27 01:11:48.397650
+510,91,9,4,Outstanding quality and service,2025-09-28 01:11:48.397650
+511,91,9,5,"Great product, highly recommend!",2025-10-02 01:11:48.397650
+512,91,2,4,Disappointed with the quality,2025-10-17 01:11:48.397650
+513,91,24,3,Perfect for my needs,2025-10-18 01:11:48.397650
+514,91,8,4,Perfect for my needs,2025-10-10 01:11:48.397650
+515,91,29,3,"Great product, highly recommend!",2025-10-04 01:11:48.397650
+516,92,44,4,Disappointed with the quality,2025-10-03 01:11:48.397650
+517,92,24,2,Perfect for my needs,2025-10-18 01:11:48.397650
+518,92,15,2,"Great product, highly recommend!",2025-09-30 01:11:48.397650
+519,92,15,5,Outstanding quality and service,2025-09-27 01:11:48.397650
+520,92,44,5,Excellent value for money,2025-10-18 01:11:48.397650
+521,92,35,1,Excellent value for money,2025-09-23 01:11:48.397650
+522,92,27,4,"Average product, nothing special",2025-10-19 01:11:48.397650
+523,92,30,1,Good quality and fast delivery,2025-09-26 01:11:48.397650
+524,93,6,5,Excellent value for money,2025-10-15 01:11:48.397650
+525,93,42,1,"Average product, nothing special",2025-10-21 01:11:48.397650
+526,93,29,5,"Average product, nothing special",2025-10-05 01:11:48.397650
+527,93,47,5,"Not bad, could be better",2025-10-13 01:11:48.397650
+528,93,30,5,Disappointed with the quality,2025-09-24 01:11:48.397650
+529,94,48,2,Perfect for my needs,2025-09-24 01:11:48.397650
+530,94,18,3,Excellent value for money,2025-10-20 01:11:48.397650
+531,94,31,4,Excellent value for money,2025-09-29 01:11:48.397650
+532,94,5,5,Disappointed with the quality,2025-09-27 01:11:48.397650
+533,94,4,5,"Not bad, could be better",2025-10-15 01:11:48.397650
+534,94,1,3,"Average product, nothing special",2025-09-26 01:11:48.397650
+535,94,13,3,Disappointed with the quality,2025-10-03 01:11:48.397650
+536,94,25,5,Excellent value for money,2025-10-22 01:11:48.397650
+537,95,29,4,Excellent value for money,2025-10-10 01:11:48.397650
+538,95,8,4,"Average product, nothing special",2025-10-13 01:11:48.397650
+539,95,36,5,"Great product, highly recommend!",2025-09-23 01:11:48.397650
+540,95,14,5,Disappointed with the quality,2025-10-13 01:11:48.397650
+541,95,17,4,Disappointed with the quality,2025-10-17 01:11:48.397650
+542,95,37,4,Excellent value for money,2025-09-27 01:11:48.397650
+543,95,20,4,"Not bad, could be better",2025-10-02 01:11:48.397650
+544,95,46,5,"Not bad, could be better",2025-10-09 01:11:48.397650
+545,96,45,4,Disappointed with the quality,2025-10-12 01:11:48.397650
+546,96,48,4,"Not bad, could be better",2025-10-02 01:11:48.397650
+547,96,25,5,Disappointed with the quality,2025-10-13 01:11:48.397650
+548,96,26,5,"Not bad, could be better",2025-10-09 01:11:48.397650
+549,96,33,5,"Great product, highly recommend!",2025-10-17 01:11:48.397650
+550,96,29,1,Perfect for my needs,2025-10-12 01:11:48.397650
+551,97,28,5,Disappointed with the quality,2025-10-20 01:11:48.397650
+552,97,47,4,Disappointed with the quality,2025-09-30 01:11:48.397650
+553,97,1,4,Outstanding quality and service,2025-10-02 01:11:48.397650
+554,97,49,5,Perfect for my needs,2025-10-02 01:11:48.397650
+555,97,27,2,Perfect for my needs,2025-10-09 01:11:48.397650
+556,97,23,2,Outstanding quality and service,2025-09-30 01:11:48.397650
+557,97,36,4,Disappointed with the quality,2025-09-26 01:11:48.397650
+558,97,8,2,"Great product, highly recommend!",2025-10-06 01:11:48.397650
+559,98,44,4,"Great product, highly recommend!",2025-09-25 01:11:48.397650
+560,98,14,1,Perfect for my needs,2025-10-13 01:11:48.397650
+561,98,42,5,"Not bad, could be better",2025-09-26 01:11:48.397650
+562,98,18,4,Outstanding quality and service,2025-10-16 01:11:48.397650
+563,99,15,3,Perfect for my needs,2025-10-01 01:11:48.397650
+564,99,46,2,Good quality and fast delivery,2025-10-21 01:11:48.397650
+565,99,33,5,Outstanding quality and service,2025-09-29 01:11:48.397650
+566,99,30,1,Disappointed with the quality,2025-10-11 01:11:48.397650
+567,99,1,4,Good quality and fast delivery,2025-10-07 01:11:48.397650
+568,100,38,5,Good quality and fast delivery,2025-09-23 01:11:48.397650
+569,100,50,3,Outstanding quality and service,2025-10-05 01:11:48.397650
+570,100,40,5,Excellent value for money,2025-09-27 01:11:48.397650
+571,100,10,5,Perfect for my needs,2025-10-14 01:11:48.397650
+572,100,20,4,Disappointed with the quality,2025-09-23 01:11:48.397650
+573,100,1,5,Outstanding quality and service,2025-10-11 01:11:48.397650
+574,100,7,5,"Not bad, could be better",2025-10-11 01:11:48.397650
+575,100,28,4,"Average product, nothing special",2025-09-25 01:11:48.397650
+576,101,28,4,Perfect for my needs,2025-10-09 01:11:48.397650
+577,101,36,4,Outstanding quality and service,2025-10-13 01:11:48.397650
+578,101,11,4,Disappointed with the quality,2025-10-10 01:11:48.397650
+579,102,26,2,"Average product, nothing special",2025-10-14 01:11:48.397650
+580,102,28,1,"Not bad, could be better",2025-10-03 01:11:48.397650
+581,102,34,5,Outstanding quality and service,2025-09-27 01:11:48.397650
+582,102,30,5,Disappointed with the quality,2025-10-20 01:11:48.397650
+583,102,48,5,"Average product, nothing special",2025-09-24 01:11:48.397650
+584,102,44,4,"Not bad, could be better",2025-10-09 01:11:48.397650
+585,102,26,3,"Great product, highly recommend!",2025-09-25 01:11:48.397650
+586,103,10,1,Outstanding quality and service,2025-10-05 01:11:48.397650
+587,103,22,4,Disappointed with the quality,2025-09-25 01:11:48.397650
+588,103,15,1,Good quality and fast delivery,2025-09-23 01:11:48.397650
+589,103,7,4,Good quality and fast delivery,2025-10-18 01:11:48.398649
+590,104,11,4,Perfect for my needs,2025-10-11 01:11:48.398649
+591,104,33,5,"Not bad, could be better",2025-10-19 01:11:48.398649
+592,104,3,5,"Average product, nothing special",2025-09-29 01:11:48.398649
+593,104,32,5,"Not bad, could be better",2025-09-26 01:11:48.398649
+594,104,14,2,Perfect for my needs,2025-10-17 01:11:48.398649
+595,105,23,2,Good quality and fast delivery,2025-10-10 01:11:48.398649
+596,105,35,1,Good quality and fast delivery,2025-09-29 01:11:48.398649
+597,105,48,5,Outstanding quality and service,2025-10-08 01:11:48.398649
+598,105,27,1,"Great product, highly recommend!",2025-09-26 01:11:48.398649
+599,105,42,4,Disappointed with the quality,2025-09-26 01:11:48.398649
+600,106,18,4,Disappointed with the quality,2025-09-23 01:11:48.398649
+601,106,2,5,"Great product, highly recommend!",2025-10-04 01:11:48.398649
+602,106,43,1,Perfect for my needs,2025-10-02 01:11:48.398649
+603,106,28,5,Perfect for my needs,2025-09-26 01:11:48.398649
+604,106,23,5,Excellent value for money,2025-10-20 01:11:48.398649
+605,106,4,3,Good quality and fast delivery,2025-09-27 01:11:48.398649
+606,106,41,3,Outstanding quality and service,2025-09-28 01:11:48.398649
+607,107,1,3,Excellent value for money,2025-09-24 01:11:48.398649
+608,107,38,3,Disappointed with the quality,2025-10-06 01:11:48.398649
+609,107,45,4,"Great product, highly recommend!",2025-10-01 01:11:48.398649
+610,107,24,5,Good quality and fast delivery,2025-10-17 01:11:48.398649
+611,107,16,3,Disappointed with the quality,2025-09-29 01:11:48.398649
+612,107,27,5,Excellent value for money,2025-09-30 01:11:48.398649
+613,108,8,4,Excellent value for money,2025-10-19 01:11:48.398649
+614,108,31,5,Excellent value for money,2025-10-01 01:11:48.398649
+615,108,6,5,Disappointed with the quality,2025-10-13 01:11:48.398649
+616,108,19,5,Disappointed with the quality,2025-10-04 01:11:48.398649
+617,108,16,4,"Average product, nothing special",2025-09-23 01:11:48.398649
+618,108,31,4,"Average product, nothing special",2025-10-04 01:11:48.398649
+619,108,25,4,"Average product, nothing special",2025-10-19 01:11:48.398649
+620,109,7,3,Disappointed with the quality,2025-09-30 01:11:48.398649
+621,109,13,5,Excellent value for money,2025-10-07 01:11:48.398649
+622,109,10,5,"Average product, nothing special",2025-10-08 01:11:48.398649
+623,109,16,4,Excellent value for money,2025-09-24 01:11:48.398649
+624,110,17,5,"Average product, nothing special",2025-10-17 01:11:48.398649
+625,110,49,2,"Average product, nothing special",2025-10-11 01:11:48.398649
+626,110,50,3,Disappointed with the quality,2025-10-01 01:11:48.398649
+627,111,24,3,"Great product, highly recommend!",2025-10-19 01:11:48.398649
+628,111,36,5,"Average product, nothing special",2025-10-02 01:11:48.398649
+629,111,17,5,Outstanding quality and service,2025-10-12 01:11:48.398649
+630,111,50,2,Outstanding quality and service,2025-10-20 01:11:48.398649
+631,111,46,4,Disappointed with the quality,2025-10-14 01:11:48.398649
+632,111,42,4,Disappointed with the quality,2025-10-14 01:11:48.398649
+633,112,49,5,"Great product, highly recommend!",2025-09-29 01:11:48.398649
+634,112,46,5,Perfect for my needs,2025-10-15 01:11:48.398649
+635,112,40,2,Excellent value for money,2025-09-28 01:11:48.398649
+636,112,42,5,Perfect for my needs,2025-10-12 01:11:48.398649
+637,112,13,3,Good quality and fast delivery,2025-10-10 01:11:48.398649
+638,112,4,3,Good quality and fast delivery,2025-10-17 01:11:48.398649
+639,113,18,3,"Great product, highly recommend!",2025-09-28 01:11:48.398649
+640,113,50,1,Outstanding quality and service,2025-10-07 01:11:48.398649
+641,113,47,4,Excellent value for money,2025-09-24 01:11:48.398649
+642,113,9,3,Excellent value for money,2025-09-24 01:11:48.398649
+643,113,32,1,Good quality and fast delivery,2025-09-28 01:11:48.398649
+644,113,31,4,"Not bad, could be better",2025-10-09 01:11:48.398649
+645,114,39,1,"Average product, nothing special",2025-10-04 01:11:48.398649
+646,114,32,3,"Not bad, could be better",2025-09-27 01:11:48.398649
+647,114,5,5,Excellent value for money,2025-10-06 01:11:48.398649
+648,114,44,1,"Not bad, could be better",2025-10-19 01:11:48.398649
+649,114,41,3,"Not bad, could be better",2025-10-13 01:11:48.398649
+650,114,11,4,Good quality and fast delivery,2025-09-25 01:11:48.398649
+651,114,49,2,Outstanding quality and service,2025-10-17 01:11:48.398649
+652,115,20,5,Disappointed with the quality,2025-10-16 01:11:48.398649
+653,115,35,4,Outstanding quality and service,2025-10-10 01:11:48.398649
+654,115,38,4,"Average product, nothing special",2025-10-21 01:11:48.398649
+655,116,4,3,Outstanding quality and service,2025-10-09 01:11:48.398649
+656,116,33,4,Outstanding quality and service,2025-09-23 01:11:48.398649
+657,116,2,3,Disappointed with the quality,2025-10-07 01:11:48.398649
+658,116,20,3,Excellent value for money,2025-10-17 01:11:48.398649
+659,116,44,5,Good quality and fast delivery,2025-10-03 01:11:48.398649
+660,117,28,4,Perfect for my needs,2025-10-07 01:11:48.398649
+661,117,23,3,Disappointed with the quality,2025-09-27 01:11:48.398649
+662,117,15,5,Good quality and fast delivery,2025-09-30 01:11:48.398649
+663,117,14,5,"Average product, nothing special",2025-10-13 01:11:48.398649
+664,118,30,4,Good quality and fast delivery,2025-10-06 01:11:48.398649
+665,118,50,2,Perfect for my needs,2025-10-13 01:11:48.398649
+666,118,21,4,Excellent value for money,2025-10-07 01:11:48.398649
+667,118,6,1,"Average product, nothing special",2025-10-22 01:11:48.398649
+668,118,33,2,Perfect for my needs,2025-10-06 01:11:48.398649
+669,118,12,5,"Great product, highly recommend!",2025-10-21 01:11:48.398649
+670,118,7,5,"Average product, nothing special",2025-10-20 01:11:48.398649
+671,118,49,5,Good quality and fast delivery,2025-10-17 01:11:48.398649
+672,119,18,4,Outstanding quality and service,2025-10-09 01:11:48.398649
+673,119,14,5,Outstanding quality and service,2025-10-22 01:11:48.398649
+674,119,19,1,"Great product, highly recommend!",2025-10-05 01:11:48.398649
+675,119,18,4,Good quality and fast delivery,2025-10-20 01:11:48.398649
+676,119,28,4,Excellent value for money,2025-10-15 01:11:48.398649
+677,119,13,3,Outstanding quality and service,2025-10-15 01:11:48.398649
+678,119,6,4,Outstanding quality and service,2025-09-30 01:11:48.398649
+679,120,46,4,Disappointed with the quality,2025-09-25 01:11:48.398649
+680,120,16,4,Good quality and fast delivery,2025-10-10 01:11:48.398649
+681,120,20,4,Excellent value for money,2025-10-16 01:11:48.398649

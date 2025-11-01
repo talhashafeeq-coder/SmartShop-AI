@@ -1,0 +1,145 @@
+# ============== ENVIRONMENT & CONFIGURATION ==============
+.env
+.env.local
+.env.*.local
+config.local.py
+
+# ============== DATABASE ==============
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+data/processed/smartshop.db
+
+# ============== PYTHON ==============
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Unit test / coverage
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+
+# ============== NODE & FRONTEND ==============
+# Dependencies
+node_modules/
+package-lock.json
+
+# Production build
+dist/
+.next/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Vite
+.vite/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# ============== IDE & EDITOR ==============
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+*.iml
+
+# ============== OS SPECIFIC ==============
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ============== TEMPORARY FILES ==============
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.swo
+*~
+.~*
+$*
+
+# ============== SENSITIVE FILES ==============
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.jks
+secrets.json
+credentials.json
+.authentication
+token.txt
+
+# ============== PROJECT SPECIFIC ==============
+# Temporary documentation/notes
+RESTART_SERVER.txt
+PRIVACY_FIXES_SUMMARY.md
+FIX_DATABASE.bat
+reset_and_restart.bat
+*.pdf
+
+# ============== SYSTEM ==============
+.env.prod
+.env.test
+dist/
+build/
+*.zip
+*.tar.gz
+
+# ============== VSCODE ==============
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+!.vscode/extensions.json
+
+# ============== MISC ==============
+.gitkeep
